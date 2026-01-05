@@ -1,12 +1,11 @@
-print("Git SaaS Demo")
+# Simple Calculator Demo
 
-print("Hello from GitHub")
-print("File created directly on GitHub")
+def add(a, b):
+    return a + b
 
-def factorial(n):
-    if n == 0:
-        return 1
-    return n * factorial(n-1)
+def subtract(a, b):
+    return a - b
 
-num = 5
-print("Factorial of", num, "is", factorial(num))
+# Test version 1
+print("Addition of 5 + 3 =", add(5, 3))
+print("Subtraction of 5 - 3 =", subtract(5, 3))
